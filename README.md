@@ -1,7 +1,7 @@
 <h3 align="center">👋 Hi there! This is rabvat. 👋</h3>
 
 <h5 align="center">
-Mandarin‌ & English ok.<br>日本語、頑張って勉強してるよ。<br>(´･ω･`)
+Mandarin‌ & English ok.<br><br><br>(´･ω･`)
 </h5>
 
 <table width="100%" align="center">
